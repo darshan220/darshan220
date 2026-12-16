@@ -71,14 +71,17 @@ I build scalable, performant, and user-focused web applications. I enjoy designi
 
 ---
 
+
 ## 🐍 Contribution Journey
 
-I believe consistency is built one commit at a time.
+<div align="center">
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/darshan220/darshan220/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
-![GitHub Contribution Snake](https://raw.githubusercontent.com/darshan220/darshan220/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+### Every contribution tells a story. Keep moving forward.
 
----
+<img src="https://raw.githubusercontent.com/darshan220/darshan220/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+
+</div>
+
 
 ### 💡 Keep Building. Keep Learning. Keep Shipping.
 
