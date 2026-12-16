@@ -1,18 +1,141 @@
-# 💫 About Me:
-🔭 I’m currently working on: <br>      React and Next JS Projects <br><br>👯 I’m looking to collaborate on<br>      Front End Projects<br><br>🤝 I’m looking for help with<br>      Open Source contribution and New opportunity to learn<br><br>🌱 I’m currently learning<br>      Node js, MongoDB, Express, and Docker<br><br>💬 Ask me about<br>      JavaScript, TypeScript, React, Nextjs
+# 👋 Hi, I'm Darshan Patel
 
+### Frontend Developer | Full-Stack Engineer | React.js & Next.js
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/darshan220/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://twitter.com/danpatel22) 
+I build scalable, performant, and user-focused web applications. I enjoy designing reusable architectures, solving complex frontend challenges, and exploring backend technologies to become a well-rounded full-stack engineer.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=darshan220&theme=nightowl&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=darshan220&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=darshan220&theme=nightowl&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- 🔭 **Currently working on:** Scalable React.js and Next.js applications.
+- 🌱 **Currently exploring:** Node.js, Express.js, Hono, Prisma, PostgreSQL, Docker and backend architecture.
+- 🏗️ **Interested in:** Full-stack development, SaaS products, AI-powered applications and system design.
+- 👯 **Open to collaborating on:** Open-source projects, developer tools and innovative web applications.
+- 💬 **Ask me about:** JavaScript, TypeScript, React.js, Next.js, Redux Toolkit and frontend architecture.
+- 📍 **Location:** Ahmedabad, Gujarat, India.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=darshan220&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darshan220/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/darshan220)
+[![X](https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/danpatel22)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danpatel22@gmail.com)
+
+---
+
+## 💻 Tech Stack
+
+### Frontend Development
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)
+
+### UI & Styling
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=flat-square&logo=chakraui&logoColor=white)
+![Shadcn UI](https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+
+### Backend Development & Databases
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black)
+
+### Tools, Architecture & DevOps
+![NX](https://img.shields.io/badge/NX-143055?style=flat-square&logo=nx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
+![PNPM](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+---
+
+## 🏢 Professional Experience
+
+**Front End Developer — Webelight Solutions Pvt. Ltd.**
+
+*August 2021 – Present*
+
+- Developed scalable and responsive applications using React.js, Next.js and TypeScript.
+- Designed reusable component libraries and modular frontend architectures.
+- Implemented Module Federation for microfrontend applications.
+- Built high-performance data grids using AG Grid Enterprise.
+- Integrated REST APIs using Axios and React Query / TanStack Query.
+- Improved application performance through code splitting, lazy loading and caching.
+- Worked with NX Monorepo, PNPM, Vite and Docker.
+- Led and mentored a team of 3 frontend developers.
+- Collaborated with backend developers, QA teams and stakeholders.
+
+---
+
+## 🚀 Featured Projects
+
+### Budget Control Admin
+- Enterprise administration application with complex data management.
+- Built advanced data grids using AG Grid Enterprise.
+- Implemented microfrontend architecture using Module Federation.
+- Integrated REST APIs and TanStack Query caching.
+- Led frontend development and mentored developers.
+
+### Enelx
+- Built responsive application interfaces using React.js.
+- Optimized performance with Redux Toolkit, code splitting and lazy loading.
+- Integrated REST APIs and React Query.
+- Improved application testing and maintainability.
+
+### Webelight Website
+- Developed using Next.js with SSR and SSG.
+- Improved SEO, performance and reusable component architecture.
+- Implemented animations using Framer Motion.
+
+### Sarvdhan
+- Worked with Strapi CMS and NX Monorepo.
+- Implemented modular frontend architecture.
+- Used Docker for consistent development environments.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Engineering — Information Technology**
+
+Sal College of Engineering  
+July 2018 – June 2021
+
+**CGPA: 8.63 / 10**
+
+---
+
+## 📊 GitHub Overview
+
+![GitHub Followers](https://img.shields.io/github/followers/darshan220?style=for-the-badge&logo=github&label=Followers)
+![Public Repositories](https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Public%20Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdarshan220&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=darshan220&style=for-the-badge&color=blueviolet)
+
+---
+
+## 🐍 Contribution Journey
+
+I believe consistency is built one commit at a time.
+
+![GitHub Contribution Snake](https://raw.githubusercontent.com/darshan220/darshan220/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+![GitHub Contribution Snake](https://raw.githubusercontent.com/darshan220/darshan220/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+
+---
+
+### 💡 Keep Building. Keep Learning. Keep Shipping.
+
+*Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
